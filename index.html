@@ -3,13 +3,119 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>KestrelApps</title>
+  <title>KestrelApps — Independent Software</title>
+  <style>
+    :root {
+      --bg: #111112;
+      --surface: #18181a;
+      --border: #27272a;
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --accent: #e4e4e7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+    }
+    main {
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 64px 24px 48px;
+      flex: 1;
+    }
+    .brand {
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 0 0 12px;
+    }
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin: 0 0 12px;
+    }
+    .lead {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin: 0 0 40px;
+    }
+    .card {
+      display: block;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .card:hover {
+      border-color: #3f3f46;
+      background: #1d1d20;
+    }
+    .card-meta {
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 6px;
+    }
+    .card h2 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0 0 6px;
+    }
+    .card p {
+      color: var(--muted);
+      margin: 0;
+      font-size: 0.95rem;
+    }
+    footer {
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    footer a:hover { text-decoration: underline; }
+  </style>
 </head>
 <body>
-  <h1>KestrelApps</h1>
-  <p>Support: support.kestrelapps@gmail.com</p>
-  <ul>
-    <li><a href="./stillroom/privacy-policy.html">Stillroom Privacy Policy</a></li>
-  </ul>
+  <main>
+    <p class="brand">KestrelApps</p>
+    <h1>Quiet, capable software.</h1>
+    <p class="lead">Independent apps built with a focus on privacy, local processing, and lasting craft.</p>
+
+    <a class="card" href="./stillroom/privacy-policy.html">
+      <div class="card-meta">Android &amp; iOS · Privacy Policy</div>
+      <h2>Stillroom</h2>
+      <p>Offline-first portrait studio and photo tools. View the full privacy pledge and data handling disclosures.</p>
+    </a>
+  </main>
+
+  <footer>
+    <span>© 2026 KestrelApps (Arunesh Kumar Prasad)</span>
+    <a href="mailto:support.kestrelapps@gmail.com">support.kestrelapps@gmail.com</a>
+  </footer>
 </body>
 </html>
